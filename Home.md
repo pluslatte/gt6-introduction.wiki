@@ -1,1 +1,3 @@
-Welcome to the gt6-introduction wiki!
+gregtech6 解説 wiki
+
+- 
